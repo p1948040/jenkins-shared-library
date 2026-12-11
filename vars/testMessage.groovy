@@ -1,3 +1,3 @@
-def call(String name,String dayOfWeek) {
-  sh "echo Hello ${name} Today is ${dayOfWeek}"
+def call(java.lang.String name,java.lang.String dayOfWeek) {
+  sh "echo Hello ${name}. Today is ${dayOfWeek}."
 }

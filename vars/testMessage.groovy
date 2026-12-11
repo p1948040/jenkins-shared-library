@@ -1,3 +1,3 @@
-def call(String message1,String message2,String message3) {
-  sh "echo ${message1} ${message2} ${message3}"
+def call(Map messageString = [:]) {
+  sh "echo ${messageString.word1} ${messageString.word2} ${messageString.word3}"
 }

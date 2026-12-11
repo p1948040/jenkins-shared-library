@@ -1,3 +1,3 @@
-def call(java.lang.String name,java.lang.String dayOfWeek) {
-  sh "echo Hello ${name}. Today is ${dayOfWeek}."
+def call(String message1,String message2,String message3) {
+  sh "echo ${message1}. ${message2}. ${message3}."
 }
